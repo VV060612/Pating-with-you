@@ -1,0 +1,15 @@
+[project]
+name = "painting-with-you"
+version = "0.1.0"
+description = "A professional AR air-painting application powered by MediaPipe and OpenCV."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python",
+    "mediapipe",
+    "numpy",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
